@@ -25,3 +25,8 @@ curl http://localhost:8080/api/notifications
 ## Документация
 Схемы C4 — docs/architecture.md, картинки — docs/*.png, конфликт — git-conflict.md.
 Образы: muchachos228/photostudio-clients:1.0, muchachos228/photostudio-photo-sessions:1.0, muchachos228/photostudio-notify:1.0
+
+## Портфолио
+- [Паспорт проекта](portfolio/Pasport_proekta_Mirzebalaev.pdf)
+- [Презентация](portfolio/Prezentatsiya_Mirzebalaev.pdf)
+- [Отчёт со скриншотами](portfolio/Otchet_Mirzebalaev.pdf)
